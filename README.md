@@ -1,4 +1,4 @@
-# Rift-Fitness-Tracker
+# RiftFit
 Track KDA for punishment system
 
 - Database PostgreSQL
@@ -109,4 +109,4 @@ Choose mode:
 [PUNISHMENTS] Press-ups: 2, Sit-ups: 0, Planks: 0min, Runs: 0km
 ```
 
-Rift Fitness Tracker isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
+RiftFit isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
