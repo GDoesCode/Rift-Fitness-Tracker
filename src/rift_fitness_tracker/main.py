@@ -25,6 +25,7 @@ def get_app_version() -> str:
 CURRENT_VERSION = get_app_version()
 REPO_OWNER = "GDoesCode"
 REPO_NAME = "Rift-Fitness-Tracker"
+APP_NAME = "RiftFit"
 EXE_NAME = os.path.basename(sys.executable) if getattr(sys, 'frozen', False) else "myapp.exe"
 
 
@@ -135,7 +136,17 @@ def run_background_tracking(worker, puuid):
         worker.stop_event.set()
 
 
+def set_console_title():
+    if sys.platform == "win32":
+        try:
+            import ctypes
+            ctypes.windll.kernel32.SetConsoleTitleW(f"{APP_NAME} v{CURRENT_VERSION}")
+        except Exception:
+            pass
+
+
 def main():
+    set_console_title()
     api_client = RiotAPIClient()
     db_api = RiftFitnessTrackerDatabase()
 

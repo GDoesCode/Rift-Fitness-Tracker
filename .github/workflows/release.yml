@@ -42,13 +42,13 @@ jobs:
       - name: Zip Executable Output
         shell: powershell
         run: |
-          Compress-Archive -Path "dist/RiftFitnessTracker.exe" -DestinationPath "RiftFitnessTracker-Windows.zip" -Force
+          Compress-Archive -Path "dist/RiftFit.exe" -DestinationPath "RiftFit-Windows.zip" -Force
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            RiftFitnessTracker-Windows.zip
-            dist/RiftFitnessTracker.exe
+            RiftFit-Windows.zip
+            dist/RiftFit.exe
           fail_on_unmatched_files: true
           generate_release_notes: true
