@@ -3,13 +3,13 @@ import time
 import base64
 import urllib3
 import requests
-from config import REGION_URL, PLATFORM_URL 
+from config import REGION_URL, PLATFORM_URL, PROXY_BASE_URL
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 class RiotAPIClient:
     def __init__(self):
-        self.server_url = "https://homeserver.tailc3477d.ts.net/api/riot" # Port 3000
+        self.server_url = f"{PROXY_BASE_URL}/api/riot" # Port 3000
         self.session = requests.Session()
         self.session.headers.update({"Accept": "application/json"})
 

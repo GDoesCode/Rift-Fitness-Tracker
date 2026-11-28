@@ -1,8 +1,9 @@
 import requests
+from config import PROXY_BASE_URL
 
 class RiftFitnessTrackerDatabase:
     def __init__(self):
-        self.server_url = "https://homeserver.tailc3477d.ts.net/api" # Port 8000
+        self.server_url = f"{PROXY_BASE_URL}/api" # Port 8000
         # Creating a Session handles connection pooling automatically
         self.session = requests.Session()
 
